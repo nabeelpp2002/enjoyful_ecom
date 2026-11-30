@@ -9,14 +9,9 @@ export default function robots(): MetadataRoute.Robots {
       disallow: [
         "/admin/",
         "/api/",
-        "/cart",
-        "/wishlist",
-        "/profile",
-        "/orders",
       ],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
-    host: SITE_URL,
   };
 }
 

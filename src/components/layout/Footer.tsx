@@ -6,7 +6,7 @@ import { Facebook, Instagram, MessageCircle, Phone } from "lucide-react";
 import { COMPANY_PHONE_DISPLAY, COMPANY_PHONE_E164, COMPANY_WHATSAPP_URL } from "@/lib/seo";
 
 const footerLinks = [
-    { label: "Play & Discover", href: "/404" },
+    { label: "Play & Discover", href: "/game" },
     { label: "About", href: "/about" },
     { label: "FAQ", href: "/faq" },
     { label: "Shop", href: "/category/all" },
@@ -55,7 +55,7 @@ export function Footer() {
                 <form className="mt-8 flex w-full max-w-[650px] items-center gap-2 rounded-[1.35rem] bg-[#48564b]/90 p-2.5 shadow-[0_18px_45px_rgba(38,49,39,.28)] backdrop-blur-md" onSubmit={(event) => event.preventDefault()}>
                     <div className="hidden shrink-0 items-center gap-2 px-2 text-left text-white sm:flex">
                         <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
-                            <Image src="/favicon-32x32.png" alt="" width={22} height={22} />
+                            <Image src="/favicon-32x32.png" alt="Enjoyful Life icon" width={22} height={22} />
                         </span>
                         <span className="editorial-body text-[11px] font-semibold leading-tight">Enjoyful<br />Life</span>
                     </div>

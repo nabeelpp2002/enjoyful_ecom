@@ -8,6 +8,17 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/:path*",
+        has: [{ type: "host", value: "enjoyfullife.com" }],
+        destination: "https://www.enjoyfullife.com/:path*",
+        permanent: true,
+      },
+      {
+        source: "/shop",
+        destination: "/category/all",
+        permanent: true,
+      },
+      {
         source: '/category',
         destination: '/category/all',
         permanent: true,
@@ -15,6 +26,11 @@ const nextConfig: NextConfig = {
       {
         source: '/category/home',
         destination: '/category/home-care',
+        permanent: true,
+      },
+      {
+        source: "/product/sweet-vanilla-handwash-500ml",
+        destination: "/product/sweet-vanilla-handwash",
         permanent: true,
       },
     ];

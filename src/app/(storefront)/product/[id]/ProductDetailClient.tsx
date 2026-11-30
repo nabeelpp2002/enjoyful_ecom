@@ -56,9 +56,6 @@ export default function ProductDetailClient({
     const selectVariant = (v: SizeVariant) => {
         setActiveVariantId(v._id);
         setSelectedImage(0);
-        if (typeof window !== "undefined" && product?.productFamily) {
-            window.history.replaceState(null, "", `/product/${product.productFamily}`);
-        }
     };
 
     // Display values come from the selected variant (price/size differ per size),

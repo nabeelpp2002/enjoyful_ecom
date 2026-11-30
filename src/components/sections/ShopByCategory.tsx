@@ -76,7 +76,7 @@ export function ShopByCategory() {
                             <span className="relative block aspect-square w-full overflow-hidden rounded-2xl border border-black/5 bg-white shadow-[0_4px_14px_rgba(26,26,27,0.07)] transition-transform group-active:scale-95">
                                 <Image
                                     src={category.image}
-                                    alt=""
+                                    alt={'Shop Enjoyful Life ' + category.name}
                                     fill
                                     sizes="(max-width: 639px) 86px, (max-width: 767px) 100px, 1px"
                                     className="object-cover object-center"
@@ -109,7 +109,7 @@ export function ShopByCategory() {
                                 >
                                     <Image
                                         src={category.image}
-                                        alt=""
+                                        alt={'Shop Enjoyful Life ' + category.name}
                                         fill
                                         sizes="(max-width: 767px) 1px, (max-width: 1023px) calc((100vw - 88px) / 2), (max-width: 1279px) calc((100vw - 160px) / 5), 224px"
                                         className="object-cover object-center transition-transform duration-500 group-hover:scale-110"

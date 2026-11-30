@@ -10,6 +10,7 @@ const PUBLIC_STATIC_PAGES = [
   { path: "/about", changeFrequency: "monthly" as const, priority: 0.7 },
   { path: "/contact", changeFrequency: "monthly" as const, priority: 0.6 },
   { path: "/faq", changeFrequency: "monthly" as const, priority: 0.6 },
+  { path: "/game", changeFrequency: "monthly" as const, priority: 0.5 },
   { path: "/shipping-returns", changeFrequency: "monthly" as const, priority: 0.6 },
   { path: "/privacy-policy", changeFrequency: "monthly" as const, priority: 0.3 },
   { path: "/terms-of-service", changeFrequency: "monthly" as const, priority: 0.3 },
