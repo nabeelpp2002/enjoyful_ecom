@@ -39,6 +39,7 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     // Exact 1x/2x widths for the 86px and 100px mobile category tiles keep
     // browsers from downloading the next oversized default candidate.
