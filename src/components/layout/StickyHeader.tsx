@@ -180,7 +180,7 @@ export function StickyHeader() {
                                 alt="Enjoyful Life logo"
                                 width={240}
                                 height={80}
-                                className={`h-16 lg:h-26 w-auto object-contain transition-all duration-300 ${isTransparent ? 'brightness-0 invert' : ''}`}
+                                className={`h-16 lg:h-24 w-auto object-contain translate-y-[5%] transition-all duration-300 ${isTransparent ? 'brightness-0 invert' : ''}`}
                                 priority
                             />
                         </Link>
