@@ -22,7 +22,7 @@ export function StaticHeroCarousel() {
             >
                 {/* One image request: the browser selects the crop before downloading. */}
                 <picture>
-                    <source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes={desktop.sizes} width={1619} height={971} />
+                    <source media="(min-width: 768px)" srcSet={desktop.srcSet ?? desktop.src} sizes={desktop.sizes} width={1619} height={971} />
                     { }
                     <img {...mobile} alt={common.alt} className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-1000 group-hover:scale-[1.01] md:object-top" />
                 </picture>
